@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERRY CHRISTMAS!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            /* Subtle green gradient */
+            background: radial-gradient(circle, #008535, #00331f);
+            background-attachment: fixed;
+            color: white;
+            font-family: 'Mountains of Christmas', cursive;
+            text-align: center;
+            margin: 0;
+            padding: 80px 20px 100px; /* Adjusted padding */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-sizing: border-box; /* Include padding in height calculation */
+        }
+
+        /* Snowflake animation container */
+        .snow-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: #fff;
+            font-size: 1.5em;
+            animation: fall linear infinite;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 10vw, 5rem);
+            margin: 0 0 30px 0;
+            /* Text flashes between Gold and White with a tacky shadow */
+            animation: flashText 1s infinite alternate;
+            text-shadow: 4px 4px 0px #000000;
+            z-index: 10;
+        }
+
+        .video-wrapper {
+            position: relative;
+            z-index: 10;
+            /* Candy Cane Striped Border */
+            padding: 15px;
+            background: repeating-linear-gradient(
+                45deg,
+                #ffffff,
+                #ffffff 10px,
+                #ff0000 10px,
+                #ff0000 20px
+            );
+            border-radius: 20px;
+            box-shadow: 0 0 30px #ffff00; /* Yellow glow */
+            width: 90%;
+            max-width: 840px;
+        }
+
+        iframe {
+            border: 5px solid #006400;
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            box-sizing: border-box;
+        }
+
+        /* Animations */
+        @keyframes flashText {
+            0% { color: #FFD700; transform: scale(1); } /* Gold */
+            100% { color: #ffffff; transform: scale(1.05); } /* White */
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-10vh) translateX(0px); opacity: 1; }
+            100% { transform: translateY(110vh) translateX(20px); opacity: 0.5; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="snow-container">
+        <div class="snowflake" style="left: 10%; animation-duration: 5s;">❄️</div>
+        <div class="snowflake" style="left: 20%; animation-duration: 7s;">❅</div>
+        <div class="snowflake" style="left: 50%; animation-duration: 4s;">❄️</div>
+        <div class="snowflake" style="left: 70%; animation-duration: 6s;">❅</div>
+        <div class="snowflake" style="left: 90%; animation-duration: 8s;">❄️</div>
+    </div>
+
+    <h1>🎄 MERRY CHRISTMAS 🎄</h1>
+
+    <div class="video-wrapper">
+        <iframe  
+            src="https://www.youtube.com/embed/iGV_FhqB18g" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</body>
+</html>
